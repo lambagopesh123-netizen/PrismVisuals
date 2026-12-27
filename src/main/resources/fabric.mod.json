@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "prism_visuals",
+  "version": "${version}",
+  "name": "Prism Visuals",
+  "description": "A lightweight visual HUD and settings overlay for Minecraft.",
+  "authors": ["Prism Visuals"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.prismvisuals.PrismVisuals"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
